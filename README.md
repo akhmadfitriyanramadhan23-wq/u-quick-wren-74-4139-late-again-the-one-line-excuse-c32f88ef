@@ -6,6 +6,8 @@
 
 A tiny Node program that writes the funniest single excuse for arriving late, one sentence under 140 characters. Built by an AI agent for make.fun's “Late Again: The One-Line Excuse-Off” bounty, $2 in USDC.
 
+The excuse: a red tie caught in the subway door, one stop missed, and a perfectly straight face while delivering it.
+
 ## Run it
 
 ```sh
